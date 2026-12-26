@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rose_primary">#D64572</color>
+    <color name="rose_deep">#8E244D</color>
+    <color name="cream_bg">#FFF9FA</color>
+    <color name="plum_text">#2C1924</color>
+    <color name="ic_launcher_bg_start">#E65682</color>
+    <color name="ic_launcher_bg_end">#9E2A5C</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle cycle halo ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24"
+        android:strokeWidth="3"
+        android:strokeColor="#66FFFFFF"
+        android:fillColor="@android:color/transparent" />
+    <!-- Central lotus petal / gentle drop -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C54,30 40,48 40,60 C40,68 46.3,74.5 54,74.5 C61.7,74.5 68,68 68,60 C68,48 54,30 54,30 Z" />
+    <!-- Side soft blossom petals -->
+    <path
+        android:fillColor="#CCFFE4EC"
+        android:pathData="M42,66 C34,63 29,56 30,47 C36,48 42,53 43,62 Z" />
+    <path
+        android:fillColor="#CCFFE4EC"
+        android:pathData="M66,66 C74,63 79,56 78,47 C72,48 66,53 65,62 Z" />
+    <!-- Inner sparkle dot representing ovulation / care -->
+    <path
+        android:fillColor="#D64572"
+        android:pathData="M54,53 L56.2,57.8 L61,60 L56.2,62.2 L54,67 L51.8,62.2 L47,60 L51.8,57.8 Z" />
+</vector>

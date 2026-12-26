@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دورتي</string>
+    <string name="notif_channel_period_name">تذكيرات الدورة الشهرية</string>
+    <string name="notif_channel_period_desc">إشعارات قبل وأثناء موعد الدورة الشهرية المتوقع</string>
+    <string name="notif_channel_ovulation_name">أيام التبويض والخصوبة</string>
+    <string name="notif_channel_ovulation_desc">تنبيهات بأيام التبويض وفترة الخصوبة العالية</string>
+    <string name="notif_channel_general_name">تذكيرات عامة</string>
+    <string name="notif_channel_general_desc">تذكيرات تسجيل نهاية الدورة والوضع السري</string>
+</resources>
